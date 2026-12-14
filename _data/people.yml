@@ -1,0 +1,21 @@
+# Lab members. Groups appear on the People page in this order.
+# photo: file name in assets/img/people/ (leave blank for a placeholder)
+pi:
+  - name: "[PI Name]"
+    role: "Principal Investigator"
+    photo: ""
+    bio: "[Short bio: title, department, research interests.]"
+    email: "[pi]@virginia.edu"
+    website: ""
+
+members:
+  - name: "[Student Name]"
+    role: "PhD Student"
+    photo: ""
+    bio: "[Research topic.]"
+    email: ""
+    website: ""
+
+alumni:
+  - name: "[Alum Name]"
+    role: "PhD 2025 → [Current position]"

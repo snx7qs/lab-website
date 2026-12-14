@@ -1,0 +1,8 @@
+# Newest first. Only title, authors, venue and year are required.
+- title: "[Paper Title]"
+  authors: "[A. Author], [B. Author], [PI Name]"
+  venue: "[Journal or Conference]"
+  year: 2026
+  pdf: ""   # link or /assets/papers/file.pdf
+  doi: ""   # e.g. 10.1000/xyz123
+  code: ""  # e.g. GitHub link

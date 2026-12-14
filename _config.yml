@@ -1,0 +1,32 @@
+# Site settings — edit these first
+title: "[Lab Name]"
+description: "[One-sentence description of the lab's research.]"
+department: "[Department], University of Virginia"
+email: "[lab-contact]@virginia.edu"
+address: "[Building, Room], Charlottesville, VA 22904"
+
+# GitHub Pages project site lives at https://snx7qs.github.io/lab-website/
+# For UVACreate or a custom domain, change baseurl to "" (or the subfolder used).
+url: "https://snx7qs.github.io"
+baseurl: "/lab-website"
+
+# Top navigation (order matters)
+nav:
+  - { title: Research, url: /research/ }
+  - { title: People, url: /people/ }
+  - { title: Publications, url: /publications/ }
+  - { title: News, url: /news/ }
+  - { title: Join, url: /join/ }
+
+markdown: kramdown
+permalink: /news/:year/:month/:title/
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
+  - NOTES.md
+  - CLAUDE.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
