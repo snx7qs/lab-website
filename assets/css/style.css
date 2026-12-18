@@ -49,6 +49,12 @@ img { max-width: 100%; height: auto; }
 .person .role { color: var(--muted); margin: 0; font-size: .95rem; }
 .person p { margin: .3rem 0; font-size: .95rem; }
 
+/* PI: full-width card, photo beside the bio */
+.people-wide { grid-template-columns: 1fr; }
+.people-wide .person { display: grid; grid-template-columns: 14rem 1fr; gap: 1.5rem; align-items: start; }
+.people-wide .person h3 { margin-top: 0; font-size: 1.25rem; }
+.people-wide .person p { font-size: 1rem; }
+
 /* Publications & news */
 .pub-list, .news-list { list-style: none; padding: 0; }
 .pub-list li, .news-list li { margin-bottom: 1rem; }
@@ -58,4 +64,6 @@ img { max-width: 100%; height: auto; }
 
 @media (max-width: 600px) {
   h1 { font-size: 1.6rem; }
+  .people-wide .person { grid-template-columns: 1fr; }
+  .people-wide .person img, .people-wide .person .photo-placeholder { max-width: 14rem; }
 }

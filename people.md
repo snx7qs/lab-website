@@ -10,7 +10,7 @@ permalink: /people/
   {% assign list = site.data.people[key] %}
   {% if list %}
 ## {{ parts[1] }}
-<div class="people-grid">
+<div class="people-grid{% if key == 'pi' %} people-wide{% endif %}">
   {% for p in list %}
   <div class="person">
     {% if p.photo != "" and p.photo %}
@@ -18,10 +18,12 @@ permalink: /people/
     {% else %}
       <div class="photo-placeholder" role="img" aria-label="No photo"></div>
     {% endif %}
+    <div class="person-info">
     <h3>{% if p.website != "" and p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
     <p class="role">{{ p.role }}</p>
     {% if p.bio %}<p>{{ p.bio }}</p>{% endif %}
     {% if p.email != "" and p.email %}<p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+    </div>
   </div>
   {% endfor %}
 </div>
