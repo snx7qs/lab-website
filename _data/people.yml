@@ -18,33 +18,33 @@ pi:
 
 # Roles and last names below are unconfirmed. Student bios left out for now (Ian, Dec 18).
 members:
+  - name: "Meng Gu"
+    role: "Graduate Student"
+    photo: ""
+    email: ""
+
   - name: "Drew Wilkers"
-    role: "[Graduate Student / Undergraduate Researcher]"
+    role: "Graduate Student"
     photo: ""
     email: ""
 
   - name: "Lakisha Jayalath"
-    role: "[Graduate Student / Undergraduate Researcher]"
+    role: "Graduate Student"
     photo: ""
     email: ""
 
-  - name: "Meng Gu"
-    role: "[Graduate Student / Undergraduate Researcher]"
+  - name: "Aroz Azam"
+    role: "Undergraduate Researcher"
     photo: ""
     email: ""
 
-  - name: "Aroz [Last name]"
-    role: "[Graduate Student / Undergraduate Researcher]"
+  - name: "Nick Fowler"
+    role: "Undergraduate Researcher"
     photo: ""
     email: ""
 
-  - name: "Nick [Last name]"
-    role: "[Graduate Student / Undergraduate Researcher]"
-    photo: ""
-    email: ""
-
-  - name: "Julie [Last name]"
-    role: "[Undergraduate Researcher]"
+  - name: "Julie Baker"
+    role: "Undergraduate Researcher"
     photo: ""
     email: ""
 
