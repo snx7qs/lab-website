@@ -1,8 +1,218 @@
+# DRAFT for Ian to review (updated Dec 18, 2026).
+# Checked against Ian's Google Scholar BibTeX export (Dec 18), plus publisher pages and arXiv.
 # Newest first. Only title, authors, venue and year are required.
-- title: "[Paper Title]"
-  authors: "[A. Author], [B. Author], [PI Name]"
-  venue: "[Journal or Conference]"
+# "pdf" points to the free arXiv PDF where one exists.
+
+# ---------- 2026 ----------
+- title: "Electrostriction in a Bose-Einstein Condensate of Dipolar Molecules"
+  authors: "H. Kwak, <strong>I. Stevenson</strong>, W. Yuan, S. Zhang, A. Toprakçı, L. Su, T. Karman, S. Will"
+  venue: "arXiv:2608.19180 (preprint)"
   year: 2026
-  pdf: ""   # link or /assets/papers/file.pdf
-  doi: ""   # e.g. 10.1000/xyz123
-  code: ""  # e.g. GitHub link
+  pdf: "https://arxiv.org/pdf/2608.19180"
+  doi: ""
+  code: ""
+
+- title: "Mapping the parameter space of double microwave shielding"
+  authors: "H. J. Jóźwiak, <strong>I. Stevenson</strong>, S. Will, T. Karman"
+  venue: "Phys. Rev. A 114, 033315"
+  year: 2026
+  pdf: "https://arxiv.org/pdf/2606.09636"
+  doi: ""
+  code: ""
+
+- title: "Colloquium: Strongly dipolar molecular Bose-Einstein condensates: From few- to many-body physics"
+  authors: "A. Schindewolf, J. Hertkorn, <strong>I. Stevenson</strong>, M. Ciardi, P. Groß, D. Wang, T. Karman, G. Quéméner, S. Will, T. Pohl, T. Langen"
+  venue: "Rev. Mod. Phys. 98, 031002"
+  year: 2026
+  pdf: "https://arxiv.org/pdf/2512.14511"
+  doi: "10.1103/r55l-f93m"
+  code: ""
+
+- title: "Observation of self-bound droplets of ultracold dipolar molecules"
+  authors: "S. Zhang, W. Yuan, N. Bigagli, H. Kwak, T. Karman, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Nature 651, 601–606"
+  year: 2026
+  pdf: "https://arxiv.org/pdf/2507.15208"
+  doi: "10.1038/s41586-026-10245-9"
+  code: ""
+
+- title: "Extreme loss suppression in an ultracold molecular gas with widely tunable dipolar interactions"
+  authors: "W. Yuan, S. Zhang, N. Bigagli, H. Kwak, C. Warner, T. Karman, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Science 393, 1226–1229"
+  year: 2026
+  pdf: "https://arxiv.org/pdf/2505.08773"
+  doi: "10.1126/science.adz0521"
+  code: ""
+
+# ---------- 2025 ----------
+- title: "Double microwave shielding"
+  authors: "T. Karman, N. Bigagli, W. Yuan, S. Zhang, <strong>I. Stevenson</strong>, S. Will"
+  venue: "PRX Quantum 6, 020358"
+  year: 2025
+  pdf: "https://arxiv.org/pdf/2501.08095"
+  doi: "10.1103/b8pm-3prn"
+  code: ""
+
+# ---------- 2024 ----------
+- title: "Three-body recombination of ultracold microwave-shielded polar molecules"
+  authors: "<strong>I. Stevenson</strong>, S. Singh, A. Elkamshishy, N. Bigagli, W. Yuan, S. Zhang, C. H. Greene, S. Will"
+  venue: "Phys. Rev. Lett. 133, 263402"
+  year: 2024
+  pdf: "https://arxiv.org/pdf/2407.04901"
+  doi: "10.1103/PhysRevLett.133.263402"
+  code: ""
+
+- title: "Dressed-state spectroscopy and magic trapping of microwave-shielded NaCs molecules"
+  authors: "S. Zhang, W. Yuan, N. Bigagli, C. Warner, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Phys. Rev. Lett. 133, 263401"
+  year: 2024
+  pdf: "https://arxiv.org/pdf/2406.19308"
+  doi: "10.1103/PhysRevLett.133.263401"
+  code: ""
+
+- title: "Observation of Bose-Einstein condensation of dipolar molecules"
+  authors: "N. Bigagli, W. Yuan, S. Zhang, B. Bulatovic, T. Karman, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Nature 631, 289–293"
+  year: 2024
+  pdf: "https://arxiv.org/pdf/2312.10965"
+  doi: "10.1038/s41586-024-07492-z"
+  code: ""
+
+# ---------- 2023 ----------
+- title: "A planar cloverleaf antenna for circularly polarized microwave fields in atomic and molecular physics experiments"
+  authors: "W. Yuan, S. Zhang, N. Bigagli, C. Warner, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Rev. Sci. Instrum. 94, 123201"
+  year: 2023
+  pdf: "https://arxiv.org/pdf/2306.14791"
+  doi: ""
+  code: ""
+
+- title: "Collisionally stable gas of bosonic dipolar ground-state molecules"
+  authors: "N. Bigagli, C. Warner, W. Yuan, S. Zhang, <strong>I. Stevenson</strong>, T. Karman, S. Will"
+  venue: "Nature Physics 19, 1579–1584"
+  year: 2023
+  pdf: "https://arxiv.org/pdf/2303.16845"
+  doi: "10.1038/s41567-023-02200-6"
+  code: ""
+
+- title: "Efficient pathway to NaCs ground state molecules"
+  authors: "C. Warner, N. Bigagli, A. Z. Lam, W. Yuan, S. Zhang, <strong>I. Stevenson</strong>, S. Will"
+  venue: "New J. Phys. 25, 053036"
+  year: 2023
+  pdf: "https://arxiv.org/pdf/2302.12293"
+  doi: ""
+  code: ""
+
+- title: "Ultracold gas of dipolar NaCs ground state molecules"
+  authors: "<strong>I. Stevenson</strong>, A. Z. Lam, N. Bigagli, C. Warner, W. Yuan, S. Zhang, S. Will"
+  venue: "Phys. Rev. Lett. 130, 113002"
+  year: 2023
+  pdf: "https://arxiv.org/pdf/2206.00652"
+  doi: "10.1103/PhysRevLett.130.113002"
+  code: ""
+
+- title: "Jet-loaded cold atomic beam source for strontium"
+  authors: "M. Kwon, A. Holman, Q. Gan, C. W. Liu, M. Molinelli, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Rev. Sci. Instrum. 94, 013202"
+  year: 2023
+  pdf: "https://arxiv.org/pdf/2210.14186"
+  doi: ""
+  code: ""
+
+# ---------- 2022 ----------
+- title: "High phase-space density gas of NaCs Feshbach molecules"
+  authors: "A. Z. Lam, N. Bigagli, C. Warner, W. Yuan, S. Zhang, E. Tiemann, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Phys. Rev. Research 4, L022019"
+  year: 2022
+  pdf: "https://arxiv.org/pdf/2202.03355"
+  doi: "10.1103/PhysRevResearch.4.L022019"
+  code: ""
+
+# ---------- 2021 ----------
+- title: "Overlapping Bose-Einstein condensates of ²³Na and ¹³³Cs"
+  authors: "C. Warner, A. Z. Lam, N. Bigagli, H. C. Liu, <strong>I. Stevenson</strong>, S. Will"
+  venue: "Phys. Rev. A 104, 033302"
+  year: 2021
+  pdf: "https://arxiv.org/pdf/2106.01334"
+  doi: "10.1103/PhysRevA.104.033302"
+  code: ""
+
+
+# ---------- 2020 ----------
+- title: "Compact two-dimensional magneto-optical trap for ultracold atom setups"
+  authors: "A. Z. Lam, C. Warner, N. Bigagli, S. Roschinski, W. Yuan, <strong>I. Stevenson</strong>, S. Will"
+  venue: "arXiv:2012.06688 (preprint)"
+  year: 2020
+  pdf: "https://arxiv.org/pdf/2012.06688"
+  doi: ""
+  code: ""
+
+# ---------- 2019 ----------
+- title: "Genetic based fitting techniques for high precision potential energy curves of diatomic molecules"
+  authors: "<strong>I. C. Stevenson</strong>, J. Pérez-Ríos"
+  venue: "J. Phys. B: At. Mol. Opt. Phys. 52, 105002"
+  year: 2019
+  pdf: ""
+  doi: ""
+  code: ""
+
+- title: "Electric dipole matrix elements for the 6p ²P<sub>J</sub> → 7s ²S<sub>1/2</sub> transition in atomic cesium"
+  authors: "G. Toh, A. Damitz, N. Glotzbach, J. Quirk, <strong>I. C. Stevenson</strong>, J. Choi, M. S. Safronova, D. S. Elliott"
+  venue: "Phys. Rev. A 99, 032504"
+  year: 2019
+  pdf: ""
+  doi: "10.1103/PhysRevA.99.032504"
+  code: ""
+
+# ---------- 2018 ----------
+- title: "Measurement of the lifetime of the 7s ²S<sub>1/2</sub> state in atomic cesium using asynchronous gated detection"
+  authors: "G. Toh, J. A. Jaramillo-Villegas, N. Glotzbach, J. Quirk, <strong>I. C. Stevenson</strong>, J. Choi, A. M. Weiner, D. S. Elliott"
+  venue: "Phys. Rev. A 97, 052507"
+  year: 2018
+  pdf: ""
+  doi: "10.1103/PhysRevA.97.052507"
+  code: ""
+
+- title: "Spectroscopy of ultracold lithium-rubidium molecules"
+  authors: "<strong>I. C. Stevenson</strong>"
+  venue: "PhD thesis, Purdue University"
+  year: 2018
+  pdf: ""
+  doi: ""
+  code: ""
+
+# ---------- 2016 ----------
+- title: "The d ³Π state of LiRb"
+  authors: "<strong>I. C. Stevenson</strong>, D. B. Blasing, A. Altaf, Y. P. Chen, D. S. Elliott"
+  venue: "J. Chem. Phys. 145"   # CHECK: article number (not in the Scholar export)
+  year: 2016
+  pdf: ""
+  doi: ""
+  code: ""
+
+- title: "Production of ultracold ground-state LiRb molecules by photoassociation through a resonantly coupled state"
+  authors: "<strong>I. C. Stevenson</strong>, D. B. Blasing, Y. P. Chen, D. S. Elliott"
+  venue: "Phys. Rev. A 94, 062510"
+  year: 2016
+  pdf: ""
+  doi: "10.1103/PhysRevA.94.062510"
+  code: ""
+
+- title: "Short-range photoassociation of LiRb"
+  authors: "D. B. Blasing, <strong>I. C. Stevenson</strong>, J. Pérez-Ríos, D. S. Elliott, Y. P. Chen"
+  venue: "Phys. Rev. A 94, 062504"
+  year: 2016
+  pdf: ""
+  doi: "10.1103/PhysRevA.94.062504"
+  code: ""
+
+- title: "C ¹Σ⁺, A ¹Σ⁺, and b ³Π<sub>0+</sub> states of LiRb"
+  authors: "<strong>I. C. Stevenson</strong>, D. B. Blasing, Y. P. Chen, D. S. Elliott"
+  venue: "Phys. Rev. A 94, 062503"
+  year: 2016
+  pdf: ""
+  doi: "10.1103/PhysRevA.94.062503"
+  code: ""
+
+# Not yet listed: your photon-changing / secondary-heating collisions preprint (DAMOP 2026 talk).
+# Add it here once it's posted.

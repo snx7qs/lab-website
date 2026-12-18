@@ -1,21 +1,54 @@
+# DRAFT for Ian to review (Dec 17, 2026). Replace every [bracketed] item before publishing.
+# Get each member's OK on their name, role and bio before this goes live (see NOTES.md).
 # Lab members. Groups appear on the People page in this order.
 # photo: file name in assets/img/people/ (leave blank for a placeholder)
 pi:
-  - name: "[PI Name]"
-    role: "Principal Investigator"
+  - name: "Ian Stevenson"
+    role: "Principal Investigator · Assistant Professor of Physics"
     photo: ""
-    bio: "[Short bio: title, department, research interests.]"
+    bio: >-
+      Ian Stevenson leads the lab's work on ultracold polar molecules, building a new
+      experiment that assembles RbAg molecules from laser-cooled rubidium and silver atoms
+      to study collisional control and entanglement of strongly dipolar molecules.
+      Before joining the University of Virginia, Ian was a postdoctoral researcher in
+      Sebastian Will's group at Columbia University, where the team created the first
+      Bose-Einstein condensate of dipolar molecules and developed microwave shielding of
+      NaCs ground-state molecules. Ian received a PhD in physics from Purdue University in 2018.
     email: "[pi]@virginia.edu"
-    website: ""
 
+# Roles and last names below are unconfirmed. Student bios left out for now (Ian, Dec 18).
 members:
-  - name: "[Student Name]"
-    role: "PhD Student"
+  - name: "Drew Wilkers"
+    role: "[Graduate Student / Undergraduate Researcher]"
     photo: ""
-    bio: "[Research topic.]"
     email: ""
-    website: ""
 
-alumni:
-  - name: "[Alum Name]"
-    role: "PhD 2025 → [Current position]"
+  - name: "Lakisha Jayalath"
+    role: "[Graduate Student / Undergraduate Researcher]"
+    photo: ""
+    email: ""
+
+  - name: "Meng Gu"
+    role: "[Graduate Student / Undergraduate Researcher]"
+    photo: ""
+    email: ""
+
+  - name: "Aroz [Last name]"
+    role: "[Graduate Student / Undergraduate Researcher]"
+    photo: ""
+    email: ""
+
+  - name: "Nick [Last name]"
+    role: "[Graduate Student / Undergraduate Researcher]"
+    photo: ""
+    email: ""
+
+  - name: "Julie [Last name]"
+    role: "[Undergraduate Researcher]"
+    photo: ""
+    email: ""
+
+# No alumni yet. Uncomment and fill in when someone leaves the group.
+# alumni:
+#   - name: "[Alum Name]"
+#     role: "PhD 2025 → [Current position]"
