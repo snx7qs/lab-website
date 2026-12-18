@@ -1,4 +1,4 @@
-# [Lab Name] website
+# Ultracold Molecules Lab website
 
 Source for the lab website, built with [Jekyll](https://jekyllrb.com/) and hosted on GitHub Pages
 at https://snx7qs.github.io/lab-website/.
@@ -7,8 +7,9 @@ at https://snx7qs.github.io/lab-website/.
 
 | To change… | Edit |
 |---|---|
-| Lab name, email, address, menu | `_config.yml` |
+| Lab name, department, address, menu | `_config.yml` |
 | Home page text | `index.md` |
+| Home page photo carousel | `_data/carousel.yml` (photos in `assets/img/carousel/`) |
 | Research | `research.md` |
 | People | `_data/people.yml` (photos in `assets/img/people/`) |
 | Publications | `_data/publications.yml` |
@@ -26,5 +27,18 @@ at https://snx7qs.github.io/lab-website/.
 4. In `_data/people.yml`, set that person's `photo:` to the file name: `photo: "meng-gu.jpg"`.
 
 Commit and push to `main`; GitHub Pages rebuilds the site in a minute or two.
+
+## Front page photos (carousel)
+
+The home page rotates through the slides listed in `_data/carousel.yml`, about every 6 seconds. 3 to 5 photos works best.
+
+1. Use landscape photos, ideally 1600×800 px (2:1), under 400 KB. They are center-cropped to that shape.
+2. Put them in `assets/img/carousel/` (on GitHub: open that folder → **Add file → Upload files**).
+3. In `_data/carousel.yml`, set each slide's `image:` to the file name and write a short `caption:`.
+   A slide with a blank `image:` shows as a navy placeholder; delete those once you have real photos.
+
+## Email addresses
+
+Never put a live (clickable `mailto:`) email on the site. Write addresses as plain text in the form `name(at)virginia.edu`.
 
 See [NOTES.md](NOTES.md) for design decisions, hosting steps (GitHub Pages and UVACreate) and the to-do list.

@@ -1,0 +1,10 @@
+# Front page photo carousel. Slides rotate in this order, about every 6 seconds.
+# 3 to 5 slides works best. Photos go in assets/img/carousel/ (landscape, ideally 1600x800 px, under 400 KB).
+# image: file name in assets/img/carousel/. Leave blank to show a navy placeholder until you have a photo.
+# caption: one short line shown over the bottom of the photo (optional).
+- image: ""
+  caption: "[Photo of the apparatus]"
+- image: ""
+  caption: "[Photo of the lab or the team]"
+- image: ""
+  caption: "[Image of data, e.g. an absorption image of the atoms]"

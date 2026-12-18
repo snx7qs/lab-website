@@ -12,6 +12,8 @@ Running log of decisions, design, and to-dos. Newest decisions at the top of eac
 
 | Date | Decision | Why |
 |------|----------|-----|
+| 2026-12-18 | **No live emails** anywhere on the site; write addresses as plain text `name(at)virginia.edu`. No lab-wide contact email. | Ian's rule: avoid spam harvesting. |
+| 2026-12-18 | Home page has a **rotating photo carousel** (3 to 5 slides) from `_data/carousel.yml` | Ian's preferred front page layout. |
 | 2026-12-14 | Build with **Jekyll**, no remote theme (own layout + CSS) | GitHub Pages builds Jekyll natively, no CI needed. Own theme keeps it simple and portable. |
 | 2026-12-14 | Host on **GitHub Pages first**, maybe move to **UVACreate** later | Free and easy to start with. UVACreate gives a `virginia.edu`-style presence if wanted. |
 | 2026-12-14 | Content lives in Markdown pages + YAML data files (`_data/`) | Non-technical lab members can add people/papers by editing a list. |
@@ -63,7 +65,8 @@ Alternatively, just push and check the GitHub Pages URL.
 
 ## To-do
 
-- [ ] Fill in real lab name, department, PI, contact email in `_config.yml`
+- [x] Fill in real lab name, department and room in `_config.yml`
+- [ ] Add 3 to 5 carousel photos (`assets/img/carousel/`, listed in `_data/carousel.yml`)
 - [ ] Turn on GitHub Pages in the repo settings
 - [ ] Write Home and Research text
 - [ ] Add people + headshots

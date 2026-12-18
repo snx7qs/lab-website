@@ -3,7 +3,7 @@ layout: page
 title: People
 permalink: /people/
 ---
-{% assign groups = "pi|Principal Investigator,members|Lab Members" | split: "," %}
+{% assign groups = "pi|Principal Investigator,grad_students|Graduate Students,undergrads|Undergraduate Students" | split: "," %}
 {% for g in groups %}
   {% assign parts = g | split: "|" %}
   {% assign key = parts[0] %}
@@ -22,7 +22,7 @@ permalink: /people/
     <h3>{% if p.website != "" and p.website %}<a href="{{ p.website }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
     <p class="role">{{ p.role }}</p>
     {% if p.bio %}<p>{{ p.bio }}</p>{% endif %}
-    {% if p.email != "" and p.email %}<p><a href="mailto:{{ p.email }}">{{ p.email }}</a></p>{% endif %}
+    {% if p.email != "" and p.email %}<p class="email">{{ p.email }}</p>{% endif %}
     </div>
   </div>
   {% endfor %}

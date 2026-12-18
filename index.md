@@ -7,6 +7,8 @@ title: Home
   <p>{{ site.description }}</p>
 </section>
 
+{% include carousel.html %}
+
 ## About the lab
 
 [Two or three short paragraphs: what the lab studies, why it matters, and the methods you use.]
