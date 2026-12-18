@@ -1,0 +1,25 @@
+{% assign slides = site.data.carousel %}
+{% if slides and slides.size > 0 %}
+<div class="carousel" aria-roledescription="carousel" aria-label="Lab photos">
+  <div class="carousel-track">
+    {% for s in slides %}
+    <figure class="slide{% if forloop.first %} is-active{% endif %}" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ slides.size }}">
+      {% if s.image != "" and s.image %}
+        <img src="{{ '/assets/img/carousel/' | append: s.image | relative_url }}" alt="{{ s.caption | default: 'Lab photo' | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %}>
+      {% else %}
+        <div class="slide-placeholder" role="img" aria-label="Photo coming soon"></div>
+      {% endif %}
+      {% if s.caption %}<figcaption>{{ s.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+  </div>
+  {% if slides.size > 1 %}
+  <button class="carousel-btn prev" type="button" aria-label="Previous photo">&#8249;</button>
+  <button class="carousel-btn next" type="button" aria-label="Next photo">&#8250;</button>
+  <div class="carousel-dots">
+    {% for s in slides %}<button type="button" aria-label="Show photo {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %}></button>{% endfor %}
+  </div>
+  {% endif %}
+</div>
+<script src="{{ '/assets/js/carousel.js' | relative_url }}" defer></script>
+{% endif %}

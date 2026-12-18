@@ -16,7 +16,8 @@ pi:
     email: "snx7qs(at)virginia.edu"
 
 # Roles and last names below are unconfirmed. Student bios left out for now (Ian, Dec 18).
-members:
+# Emails are shown as plain text, never as links. Write them as name(at)virginia.edu.
+grad_students:
   - name: "Meng Gu"
     role: "Graduate Student"
     photo: ""
@@ -32,6 +33,7 @@ members:
     photo: ""
     email: ""
 
+undergrads:
   - name: "Aroz Azam"
     role: "Undergraduate Researcher"
     photo: ""

@@ -1,9 +1,9 @@
 # Site settings — edit these first
-title: "[Lab Name]"
-description: "[One-sentence description of the lab's research.]"
-department: "[Department], University of Virginia"
-email: "[lab-contact]@virginia.edu"
-address: "[Building, Room], Charlottesville, VA 22904"
+title: "Ultracold Molecules Lab"
+description: "The lab works on assembling RbAg molecules from laser cooled atoms to study strongly interacting Bose-Einstein condensates and quantum information."
+department: "Department of Physics, University of Virginia"
+address: "PLSB041, Charlottesville, VA 22904"
+# Never put a live (clickable) email address on the site. Write emails as name(at)virginia.edu, as plain text.
 
 # GitHub Pages project site lives at https://snx7qs.github.io/lab-website/
 # For UVACreate or a custom domain, change baseurl to "" (or the subfolder used).

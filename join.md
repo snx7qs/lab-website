@@ -9,5 +9,5 @@ permalink: /join/
 
 ## Contact
 
-**Email:** <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+{% assign pi = site.data.people.pi | first %}**{{ pi.name }}:** {{ pi.email }}<br>
 **Address:** {{ site.address }}
