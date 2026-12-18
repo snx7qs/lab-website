@@ -6,7 +6,8 @@ permalink: /people/
 {% assign groups = "pi|Principal Investigator,members|Lab Members" | split: "," %}
 {% for g in groups %}
   {% assign parts = g | split: "|" %}
-  {% assign list = site.data.people[parts[0]] %}
+  {% assign key = parts[0] %}
+  {% assign list = site.data.people[key] %}
   {% if list %}
 ## {{ parts[1] }}
 <div class="people-grid">
